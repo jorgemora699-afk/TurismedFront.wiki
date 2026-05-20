@@ -1,0 +1,57 @@
+📱 Turismed — Documentación Wiki
+ 
+>Aplicación móvil de turismo inteligente para la ciudad de Medellín, Colombia.
+ 
+---
+ 
+## 1. Contexto del Problema
+ 
+Medellín es una ciudad con una oferta turística rica y diversa: bares, restaurantes, parques, museos, circuitos de rumba, experiencias culturales y mucho más. Sin embargo, tanto turistas como residentes enfrentan el mismo problema: **no saben qué hacer, dónde ir, ni cómo aprovechar la ciudad según sus gustos personales**.
+ 
+Las alternativas actuales (Google Maps, TripAdvisor, redes sociales) ofrecen información genérica que no considera las preferencias individuales del usuario: si viaja solo o acompañado, si prefiere salir de noche o de día, qué tipo de experiencias disfruta, o si quiere aprovechar descuentos y promociones.
+ 
+**Turismed** nace para resolver este problema: una app que conoce al usuario, aprende sus preferencias y le recomienda experiencias auténticas en Medellín de forma personalizada.
+
+---
+ 
+## 2. Usuario Final
+ 
+### Perfil Principal
+- **Turistas nacionales e internacionales** que visitan Medellín y no conocen la ciudad.
+- **Residentes de Medellín** que quieren descubrir nuevos lugares o aprovechar la oferta local.
+### Características del usuario:
+| Atributo | Descripción |
+|---|---|
+| Edad | 18 – 45 años |
+| Dispositivo | Smartphone (Android / iOS) |
+| Conectividad | Acceso a internet móvil |
+| Motivación | Descubrir lugares, vivir experiencias, ahorrar con cupones |
+| Comportamiento | Toma decisiones basadas en recomendaciones personalizadas |
+ 
+### Segmentación por tipo de usuario:
+- 🧍 **Viajero solo:** busca actividades seguras, culturales o de relajación.
+- 👥 **Grupo de amigos:** busca planes de rumba, restaurantes y experiencias compartidas.
+- 🌙 **Usuario nocturno:** interesado en bares, eventos y vida nocturna.
+- ☀️ **Usuario diurno:** prefiere museos, parques, gastronomía y cultura.
+
+4. Alcance Final
+
+**✅ Incluido en el alcance (MVP):**
+ 
+- Registro e inicio de sesión (correo electrónico / OAuth).
+- Encuesta de preferencias al momento del registro.
+- Motor de recomendación de lugares basado en preferencias.
+- Visualización de lugares en mapa interactivo (Google Maps).
+- Listado de lugares con detalle (fotos, descripción, horarios, ubicación).
+- Sistema de cupones digitales para redimir en establecimientos.
+- Perfil de usuario editable.
+- Categorías de lugares: restaurantes, bares, parques, museos, eventos, vida nocturna.
+
+
+**❌ Fuera del alcance (MVP):**
+ 
+- Reservas en línea directas desde la app.
+- Chat entre usuarios.
+- Comentarios y reseñas de usuarios.
+- Integración con plataformas de pago (para versión futura).
+- Soporte multiidioma (inicialmente solo español).
