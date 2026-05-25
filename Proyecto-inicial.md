@@ -73,3 +73,23 @@ Las alternativas actuales (Google Maps, TripAdvisor, redes sociales) ofrecen inf
 - Comentarios y reseñas de usuarios.
 - Integración con plataformas de pago (para versión futura).
 - Soporte multiidioma (inicialmente solo español).
+
+# 6. Diseño de Pantallas
+
+El diseño de las pantallas de Turismed está desarrollado en **Figma**, 
+organizado por flujos de usuario e incluyendo un prototipo interactivo 
+navegable entre todas las pantallas.
+
+### Pantallas diseñadas:
+
+| # | Pantalla | Descripción |
+|---|---|---|
+| 1 | Splash | Pantalla de carga con ilustración de Medellín y animación |
+| 2 | Login | Formulario de inicio de sesión y creación de cuenta |
+| 3 | Home vacío | Pantalla inicial sin recomendaciones, invita a responder encuesta |
+| 4 | Encuesta | 6 preguntas para capturar preferencias del usuario |
+| 5 | Modal ¡Listo! | Confirmación de encuesta guardada |
+| 6 | Home con recomendaciones | Lista de lugares recomendados según preferencias |
+| 7 | Detalle de lugar | Info, contacto rápido y horarios del lugar |
+| 8 | Promociones | Lista de cupones disponibles y canjeados |
+| 9 | Modal ¡Éxito! | Confirmación de cupón canjeado exitosamente |
