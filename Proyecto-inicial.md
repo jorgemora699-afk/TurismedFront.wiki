@@ -53,6 +53,7 @@ Las alternativas actuales (Google Maps, TripAdvisor, redes sociales) ofrecen inf
 5. El usuario puede filtrar, redimir **cupones de descuento** en los lugares recomendados.
 
 
+## 4. Alcance Final
 **✅ Incluido en el alcance (MVP):**
  
 - Registro e inicio de sesión (correo electrónico / OAuth).
