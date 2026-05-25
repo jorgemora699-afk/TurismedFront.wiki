@@ -13,3 +13,16 @@
 - **Ingreso estimado:** ~$7.500.000 COP/mes al alcanzar la meta.
 
 ---
+
+## 8. Estrategia de Visibilidad
+
+### Canales de adquisición de usuarios:
+
+| Canal | Táctica |
+|---|---|
+| **Redes sociales** | Contenido orgánico en Instagram y TikTok mostrando planes en Medellín. Reels cortos tipo "¿Qué hacer hoy en Medellín?" |
+| **Influencers locales** | Alianzas con creadores de contenido turístico de Medellín. |
+| **ASO (App Store Optimization)** | Optimización de descripción, keywords y screenshots en Google Play y App Store. |
+| **Alianzas con hoteles** | Tarjetas o QR en recepción que invitan a descargar la app. |
+| **Alianzas con Procolombia / Alcaldía** | Gestionar apoyo institucional para posicionarse como app oficial de turismo. |
+| **Marketing de referidos** | Cupones extra al usuario que invite a un amigo y este se registre. |
