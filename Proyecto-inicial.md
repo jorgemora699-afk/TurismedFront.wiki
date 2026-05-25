@@ -34,7 +34,7 @@ Las alternativas actuales (Google Maps, TripAdvisor, redes sociales) ofrecen inf
 - 🌙 **Usuario nocturno:** interesado en bares, eventos y vida nocturna.
 - ☀️ **Usuario diurno:** prefiere museos, parques, gastronomía y cultura.
 
-# ## 3. Caso de Uso Principal
+## 3. Caso de Uso Principal
 
 ### CU-01: Recomendación personalizada de lugares
 
