@@ -93,3 +93,8 @@ navegable entre todas las pantallas.
 | 7 | Detalle de lugar | Info, contacto rápido y horarios del lugar |
 | 8 | Promociones | Lista de cupones disponibles y canjeados |
 | 9 | Modal ¡Éxito! | Confirmación de cupón canjeado exitosamente |
+
+### Prototipo interactivo:
+
+El prototipo conecta todas las pantallas simulando el flujo real de la app: 
+> 🔗 **Link Figma:** *(https://www.figma.com/proto/VlbJx8h1JFD2asFdCV7bmf/TURISMED---MOVIL?node-id=61-17&t=fJ62OjdQJWL9OPXG-1)*
