@@ -27,5 +27,5 @@
 
 ---
 
-*Documentación generada para el proyecto **Turismed** — Versión 1.0*  
+*Documentación proyecto **Turismed** — Versión 1.0*  
 *Última actualización: Mayo 2026*
