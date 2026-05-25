@@ -28,4 +28,4 @@
 ---
 
 *Documentación proyecto **Turismed** — Versión 1.0*  
-*Última actualización: Marzo 2026*
+*Última actualización: Abril 2026*
