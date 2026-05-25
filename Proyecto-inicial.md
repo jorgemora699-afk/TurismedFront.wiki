@@ -23,7 +23,7 @@ Las alternativas actuales (Google Maps, TripAdvisor, redes sociales) ofrecen inf
 | Atributo | Descripción |
 |---|---|
 | Edad | 18 – 45 años |
-| Dispositivo | Smartphone (Android / iOS) |
+| Dispositivo | Smartphone (Android) |
 | Conectividad | Acceso a internet móvil |
 | Motivación | Descubrir lugares, vivir experiencias, ahorrar con cupones |
 | Comportamiento | Toma decisiones basadas en recomendaciones personalizadas |
@@ -34,7 +34,24 @@ Las alternativas actuales (Google Maps, TripAdvisor, redes sociales) ofrecen inf
 - 🌙 **Usuario nocturno:** interesado en bares, eventos y vida nocturna.
 - ☀️ **Usuario diurno:** prefiere museos, parques, gastronomía y cultura.
 
-4. Alcance Final
+# ## 3. Caso de Uso Principal
+
+### CU-01: Recomendación personalizada de lugares
+
+**Actor:** Usuario registrado  
+**Precondición:** El usuario ha completado el registro y la encuesta de preferencias.  
+**Flujo principal:**
+
+1. El usuario instala la app y se registra (correo).
+2. Al ingresar por primera vez, completa una **encuesta de preferencias** que incluye:
+   - Tipo de actividad favorita (cultura, gastronomía, rumba, naturaleza, etc.)
+   - Horario preferido (día / noche)
+   - Estilo de viaje (solo / con amigos / en familia)
+   - Presupuesto aproximado (bajo, medio, alto)
+3. El sistema procesa las respuestas y genera una **lista de lugares recomendados** en Medellín.
+4. El usuario visualiza los lugares en un **mapa interactivo** y en formato de tarjetas.
+5. El usuario puede filtrar, redimir **cupones de descuento** en los lugares recomendados.
+
 
 **✅ Incluido en el alcance (MVP):**
  
