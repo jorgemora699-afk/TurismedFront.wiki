@@ -83,12 +83,19 @@ Los endpoints protegidos requieren token JWT en el header:
 
 ---
 
+### Referencias
+- 🔓 **Público** → no requiere token
+- 🔒 **JWT** → requiere token de usuario
+- 🔒 **Admin** → requiere token de administrador
+
+---
+
 ### 1. Authentication
 
 | Método | Endpoint | Descripción | Auth |
 |---|---|---|---|
-| POST | `/users/register` | Registro de nuevo usuario | ❌ |
-| POST | `/users/login` | Inicio de sesión | ❌ |
+| POST | `/users/register` | Registro de nuevo usuario | 🔓 Público |
+| POST | `/users/login` | Inicio de sesión | 🔓 Público |
 
 **POST `/users/register`**
 ```json
@@ -135,9 +142,9 @@ Los endpoints protegidos requieren token JWT en el header:
 
 | Método | Endpoint | Descripción | Auth |
 |---|---|---|---|
-| GET | `/users/{id}` | Obtener usuario por ID | ❌ |
-| PATCH | `/users/{id}` | Actualizar usuario | ✅ |
-| DELETE | `/users/{id}` | Eliminar usuario (Solo Admin) | ✅ |
+| GET | `/users/{id}` | Obtener usuario por ID | 🔓 Público |
+| PATCH | `/users/{id}` | Actualizar usuario | 🔒 JWT |
+| DELETE | `/users/{id}` | Eliminar usuario | 🔒 Admin |
 
 ---
 
@@ -145,9 +152,9 @@ Los endpoints protegidos requieren token JWT en el header:
 
 | Método | Endpoint | Descripción | Auth |
 |---|---|---|---|
-| GET | `/questionnaire/questions` | Obtener preguntas | ❌ |
-| POST | `/questionnaire/submit` | Enviar respuestas | ❌ |
-| GET | `/questionnaire/answers/{id}` | Obtener respuestas del usuario | ✅ |
+| GET | `/questionnaire/questions` | Obtener preguntas | 🔓 Público |
+| POST | `/questionnaire/submit` | Enviar respuestas | 🔓 Público |
+| GET | `/questionnaire/answers/{id}` | Respuestas del usuario | 🔒 JWT |
 
 **POST `/questionnaire/submit`**
 ```json
@@ -181,11 +188,11 @@ Los endpoints protegidos requieren token JWT en el header:
 
 | Método | Endpoint | Descripción | Auth |
 |---|---|---|---|
-| POST | `/places` | Crear lugar (Solo Admin) | ✅ |
-| GET | `/places` | Listar todos los lugares | ❌ |
-| GET | `/places/{id}` | Obtener lugar por ID | ❌ |
-| PATCH | `/places/{id}` | Actualizar lugar (Solo Admin) | ✅ |
-| DELETE | `/places/{id}` | Eliminar lugar (Solo Admin) | ✅ |
+| POST | `/places` | Crear lugar | 🔒 Admin |
+| GET | `/places` | Listar todos los lugares | 🔓 Público |
+| GET | `/places/{id}` | Obtener lugar por ID | 🔓 Público |
+| PATCH | `/places/{id}` | Actualizar lugar | 🔒 Admin |
+| DELETE | `/places/{id}` | Eliminar lugar | 🔒 Admin |
 
 **Query Params opcionales para GET `/places`:**
 - `category_id` → filtrar por categoría
@@ -198,11 +205,11 @@ Los endpoints protegidos requieren token JWT en el header:
 
 | Método | Endpoint | Descripción | Auth |
 |---|---|---|---|
-| POST | `/promotions/generate` | Crear promoción (Solo Admin) | ✅ |
-| GET | `/promotions/validate/{code}` | Validar código | ❌ |
-| POST | `/promotions/redeem` | Redimir promoción | ❌ |
-| GET | `/promotions/user/{id}` | Promociones del usuario | ✅ |
-| GET | `/promotions/active` | Promociones activas | ❌ |
+| POST | `/promotions/generate` | Crear promoción | 🔒 Admin |
+| GET | `/promotions/validate/{code}` | Validar código | 🔓 Público |
+| POST | `/promotions/redeem` | Redimir promoción | 🔓 Público |
+| GET | `/promotions/user/{id}` | Promociones del usuario | 🔒 JWT |
+| GET | `/promotions/active` | Promociones activas | 🔓 Público |
 
 **POST `/promotions/redeem`**
 ```json
@@ -224,7 +231,7 @@ Los endpoints protegidos requieren token JWT en el header:
 
 | Método | Endpoint | Descripción | Auth |
 |---|---|---|---|
-| GET | `/recommendations/{user_id}` | Obtener recomendaciones del usuario | ✅ |
+| GET | `/recommendations/{user_id}` | Recomendaciones del usuario | 🔒 JWT |
 
 **GET `/recommendations/1`**
 ```json
