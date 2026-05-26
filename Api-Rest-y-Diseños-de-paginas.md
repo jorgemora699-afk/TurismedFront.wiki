@@ -175,8 +175,6 @@ Los endpoints protegidos requieren token JWT en el header:## 5. API REST Documen
 }
 ```
 
----
-
 > 🔗 **Colección Postman:** *(agregar enlace o adjuntar archivo JSON)*
 
 ---
