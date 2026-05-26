@@ -180,9 +180,6 @@ Los endpoints protegidos requieren token JWT en el header:## 5. API REST Documen
 > 🔗 **Colección Postman:** *(agregar enlace o adjuntar archivo JSON)*
 
 ---
-
-> 🔗 **Colección Postman:** *(agregar enlace o adjuntar archivo JSON)*
-
 # 6. Diseño de Pantallas
 
 El diseño de las pantallas de Turismed está desarrollado en **Figma**, 
