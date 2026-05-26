@@ -1,4 +1,4 @@
-11. Roadmap y Mejoras Futuras
+# 11. Roadmap y Mejoras Futuras
 
 ### Versión 1.0 — MVP (Meses 1-4)
 - [x] Registro y autenticación
