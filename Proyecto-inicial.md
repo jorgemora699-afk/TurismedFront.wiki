@@ -74,6 +74,182 @@ Las alternativas actuales (Google Maps, TripAdvisor, redes sociales) ofrecen inf
 - Integración con plataformas de pago (para versión futura).
 - Soporte multiidioma (inicialmente solo español).
 
+## 5. API REST Documentada
+
+La API de Turismed sigue el estándar REST y está documentada en **Postman**.
+
+### Autenticación
+Los endpoints protegidos requieren token JWT en el header:
+
+---
+
+### 1. Authentication
+
+| Método | Endpoint | Descripción | Auth |
+|---|---|---|---|
+| POST | `/users/register` | Registro de nuevo usuario | ❌ |
+| POST | `/users/login` | Inicio de sesión | ❌ |
+
+**POST `/users/register`**
+```json
+// Request
+{
+  "name": "María López",
+  "email": "maria@email.com",
+  "password": "Maria123!@",
+  "phone": "3001234567"
+}
+// Response 201
+{
+  "success": true,
+  "message": "User registered successfully",
+  "data": {
+    "id": 1,
+    "name": "María López",
+    "email": "maria@email.com",
+    "role": "user"
+  }
+}
+```
+
+**POST `/users/login`**
+```json
+// Request
+{
+  "email": "maria@email.com",
+  "password": "Maria123!@"
+}
+// Response 200
+{
+  "success": true,
+  "data": {
+    "user": { "id": 1, "name": "María López", "role": "user" },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+  }
+}
+```
+
+---
+
+### 2. Users
+
+| Método | Endpoint | Descripción | Auth |
+|---|---|---|---|
+| GET | `/users/{id}` | Obtener usuario por ID | ❌ |
+| PATCH | `/users/{id}` | Actualizar usuario | ✅ |
+| DELETE | `/users/{id}` | Eliminar usuario (Solo Admin) | ✅ |
+
+---
+
+### 3. Questionnaire
+
+| Método | Endpoint | Descripción | Auth |
+|---|---|---|---|
+| GET | `/questionnaire/questions` | Obtener preguntas | ❌ |
+| POST | `/questionnaire/submit` | Enviar respuestas | ❌ |
+| GET | `/questionnaire/answers/{id}` | Obtener respuestas del usuario | ✅ |
+
+**POST `/questionnaire/submit`**
+```json
+// Request
+{
+  "user_id": 1,
+  "answers": [
+    {"question_id": 1, "answer": "Jazz"},
+    {"question_id": 2, "answer": "Tranquilo"},
+    {"question_id": 3, "answer": "Italiana"},
+    {"question_id": 4, "answer": "Viernes"},
+    {"question_id": 5, "answer": "Pareja"},
+    {"question_id": 6, "answer": "Alto"}
+  ]
+}
+// Response 200
+{
+  "success": true,
+  "message": "Questionnaire submitted successfully",
+  "data": {
+    "user_id": 1,
+    "category_assigned": "Foodies",
+    "category_id": 1
+  }
+}
+```
+
+---
+
+### 4. Places
+
+| Método | Endpoint | Descripción | Auth |
+|---|---|---|---|
+| POST | `/places` | Crear lugar (Solo Admin) | ✅ |
+| GET | `/places` | Listar todos los lugares | ❌ |
+| GET | `/places/{id}` | Obtener lugar por ID | ❌ |
+| PATCH | `/places/{id}` | Actualizar lugar (Solo Admin) | ✅ |
+| DELETE | `/places/{id}` | Eliminar lugar (Solo Admin) | ✅ |
+
+**Query Params opcionales para GET `/places`:**
+- `category_id` → filtrar por categoría
+- `type` → filtrar por tipo (restaurant, bar, etc.)
+- `search` → búsqueda por nombre
+
+---
+
+### 5. Promotions
+
+| Método | Endpoint | Descripción | Auth |
+|---|---|---|---|
+| POST | `/promotions/generate` | Crear promoción (Solo Admin) | ✅ |
+| GET | `/promotions/validate/{code}` | Validar código | ❌ |
+| POST | `/promotions/redeem` | Redimir promoción | ❌ |
+| GET | `/promotions/user/{id}` | Promociones del usuario | ✅ |
+| GET | `/promotions/active` | Promociones activas | ❌ |
+
+**POST `/promotions/redeem`**
+```json
+// Request
+{
+  "user_id": 1,
+  "code": "BIENVENIDA2024"
+}
+// Response 200
+{
+  "success": true,
+  "message": "Promotion redeemed successfully"
+}
+```
+
+---
+
+### 6. Recommendations
+
+| Método | Endpoint | Descripción | Auth |
+|---|---|---|---|
+| GET | `/recommendations/{user_id}` | Obtener recomendaciones del usuario | ✅ |
+
+**GET `/recommendations/1`**
+```json
+// Response 200
+{
+  "success": true,
+  "data": {
+    "user": { "id": 1, "category_id": 1 },
+    "recommendations": [
+      {
+        "id": 1,
+        "name": "La Trattoria Italiana",
+        "rating": 4.5,
+        "place_type": "restaurant"
+      }
+    ],
+    "total": 3
+  }
+}
+```
+
+---
+
+> 🔗 **Colección Postman:** *(agregar enlace o adjuntar archivo JSON)*
+
 # 6. Diseño de Pantallas
 
 El diseño de las pantallas de Turismed está desarrollado en **Figma**, 
