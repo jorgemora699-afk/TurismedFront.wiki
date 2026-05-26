@@ -60,7 +60,7 @@ Las alternativas actuales (Google Maps, TripAdvisor, redes sociales) ofrecen inf
 - Encuesta de preferencias al momento del registro.
 - Motor de recomendación de lugares basado en preferencias.
 - Visualización de lugares en mapa interactivo (Google Maps).
-- Listado de lugares con detalle (fotos, descripción, horarios, ubicación).
+- Listado de lugares con detalle (descripción, horarios, ubicación).
 - Sistema de cupones digitales para redimir en establecimientos.
 - Perfil de usuario editable.
 - Categorías de lugares: restaurantes, bares, parques, museos, eventos, vida nocturna.
