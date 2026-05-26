@@ -178,3 +178,32 @@ Los endpoints protegidos requieren token JWT en el header:## 5. API REST Documen
 ---
 
 > 🔗 **Colección Postman:** *(agregar enlace o adjuntar archivo JSON)*
+
+---
+
+> 🔗 **Colección Postman:** *(agregar enlace o adjuntar archivo JSON)*
+
+# 6. Diseño de Pantallas
+
+El diseño de las pantallas de Turismed está desarrollado en **Figma**, 
+organizado por flujos de usuario e incluyendo un prototipo interactivo 
+navegable entre todas las pantallas.
+
+### Pantallas diseñadas:
+
+| # | Pantalla | Descripción |
+|---|---|---|
+| 1 | Splash | Pantalla de carga con ilustración de Medellín y animación |
+| 2 | Login | Formulario de inicio de sesión y creación de cuenta |
+| 3 | Home vacío | Pantalla inicial sin recomendaciones, invita a responder encuesta |
+| 4 | Encuesta | 6 preguntas para capturar preferencias del usuario |
+| 5 | Modal ¡Listo! | Confirmación de encuesta guardada |
+| 6 | Home con recomendaciones | Lista de lugares recomendados según preferencias |
+| 7 | Detalle de lugar | Info, contacto rápido y horarios del lugar |
+| 8 | Promociones | Lista de cupones disponibles y canjeados |
+| 9 | Modal ¡Éxito! | Confirmación de cupón canjeado exitosamente |
+
+### Prototipo interactivo:
+
+El prototipo conecta todas las pantallas simulando el flujo real de la app: 
+> 🔗 **Link Figma:** *(https://www.figma.com/proto/VlbJx8h1JFD2asFdCV7bmf/TURISMED---MOVIL?node-id=61-17&t=fJ62OjdQJWL9OPXG-1)*
