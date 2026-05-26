@@ -1,3 +1,10 @@
+## 5. API REST Documentada
+
+La API de Turismed sigue el estándar REST y está documentada en **Postman**.
+
+### Autenticación
+Los endpoints protegidos requieren token JWT en el header:## 5. API REST Documentada
+
 ### Referencias
 - 🔓 **Público** → no requiere token
 - 🔒 **JWT** → requiere token de usuario
